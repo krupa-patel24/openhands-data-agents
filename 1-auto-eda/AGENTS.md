@@ -17,6 +17,8 @@
 - Read with the right encoding (try utf-8, then cp1252).
 - Fix data types, trim spaces, treat missing values per the 40% rule: if a column has more than 40% missing, report it, do not impute it.
 - If rows are removed (exact duplicates), list their IDs as an ASSUMPTION and show raw totals next to cleaned totals.
+- Read ID-like columns (Postal Code, ZIP, phone, any ID) as text (dtype=str) from the start. Count digits by text length, never by numeric value.
+- If a US postal column has 4-digit values only in states whose zips start with 0, treat it as a lost leading zero. Say so as an ASSUMPTION, and pad to 5 digits only in a separate column.
 
 ## Step 3: Chart plan, then charts
 - First write outputs/chart_plan.md: for each chart, the columns used and why that chart type fits.
