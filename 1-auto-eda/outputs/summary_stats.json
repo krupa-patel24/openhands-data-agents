@@ -3,334 +3,803 @@
     "rows": 9994,
     "columns": 21,
     "encoding": "cp1252",
-    "dtypes_raw": {
-      "Row ID": "int64",
-      "Order ID": "str",
-      "Order Date": "str",
-      "Ship Date": "str",
-      "Ship Mode": "str",
-      "Customer ID": "str",
-      "Customer Name": "str",
-      "Segment": "str",
-      "Country": "str",
-      "City": "str",
-      "State": "str",
-      "Postal Code": "int64",
-      "Region": "str",
-      "Product ID": "str",
-      "Category": "str",
-      "Sub-Category": "str",
-      "Product Name": "str",
-      "Sales": "float64",
-      "Quantity": "int64",
-      "Discount": "float64",
-      "Profit": "float64"
-    },
-    "missing_raw": {},
-    "duplicate_full_rows_raw": 0,
-    "duplicate_records_excluding_row_id": 1,
-    "duplicate_order_product_pairs": 8
+    "missing_total": 0,
+    "duplicates": 1,
+    "pair_dups": 8,
+    "countries": 1,
+    "country_name": "United States",
+    "dup_row_ids": "3406 and 3407",
+    "dup_order": "US-2014-150119",
+    "dup_product": "FUR-CH-10002965",
+    "dup_sales": 281.372,
+    "dup_qty": 2,
+    "dup_disc": 0.3,
+    "dup_profit": -12.0588
   },
   "totals": {
+    "rows": 9993,
     "sales": 2296919.4883000003,
     "profit": 286409.0805,
     "margin": 12.469269469779174,
-    "rows": 9993,
+    "raw_sales": 2297200.8603,
+    "raw_profit": 286397.0217,
     "orders": 5009,
     "customers": 793,
     "products": 1862,
+    "months": 48,
     "avg_order": 458.55849237372735,
     "median_line": 54.48,
     "mean_line": 229.8528458220755,
     "max_line": 22638.48,
-    "p99_line": 2481.942399999998,
     "units": 37871,
-    "avg_qty": 3.7897528269788854,
-    "date_min": "2014-01-03 00:00:00",
-    "date_max": "2017-12-30 00:00:00",
     "ship_days": 3.9581707195036526,
     "loss_rows": 1870,
     "loss_amount": -156119.2269,
     "discounted_share": 51.98639047333133,
     "discount_mean": 15.61883318322826,
-    "skew": 12.972141558363262
+    "date_min": "2014-01-03 00:00:00",
+    "date_max": "2017-12-30 00:00:00"
   },
-  "by_category": {
-    "Technology": {
-      "Sales": 836154.03,
-      "Profit": 145454.95,
-      "Lines": 1847,
-      "Margin %": 17.4
-    },
-    "Furniture": {
-      "Sales": 741718.42,
-      "Profit": 18463.33,
-      "Lines": 2120,
-      "Margin %": 2.5
-    },
-    "Office Supplies": {
-      "Sales": 719047.03,
-      "Profit": 122490.8,
-      "Lines": 6026,
-      "Margin %": 17.0
-    }
+  "charts": {
+    "median sales per line": 54.48,
+    "highest month of sales": 118447.825,
+    "sales to profit peak ratio": 6.6226321845046305,
+    "largest sub-category by sales": 330007.054,
+    "margin at 0% discount": 29.5,
+    "correlation discount vs profit": -0.2194810008295792,
+    "largest state by sales": 457687.6315
   },
-  "by_subcategory": {
-    "Phones": {
-      "Sales": 330007.05,
-      "Profit": 44515.73,
-      "Lines": 889,
-      "Margin %": 13.5
+  "groups": {
+    "by_cat": {
+      "Technology": {
+        "Sales": 836154.033,
+        "Profit": 145454.9481,
+        "Lines": 1847,
+        "Margin %": 17.4,
+        "Share of sales %": 36.4
+      },
+      "Furniture": {
+        "Sales": 741718.4233,
+        "Profit": 18463.3316,
+        "Lines": 2120,
+        "Margin %": 2.5,
+        "Share of sales %": 32.3
+      },
+      "Office Supplies": {
+        "Sales": 719047.032,
+        "Profit": 122490.8008,
+        "Lines": 6026,
+        "Margin %": 17.0,
+        "Share of sales %": 31.3
+      }
     },
-    "Chairs": {
-      "Sales": 328167.73,
-      "Profit": 26602.23,
-      "Lines": 616,
-      "Margin %": 8.1
+    "by_sub": {
+      "Phones": {
+        "Sales": 330007.054,
+        "Profit": 44515.7306,
+        "Lines": 889,
+        "Margin %": 13.5,
+        "Share of sales %": 14.4
+      },
+      "Chairs": {
+        "Sales": 328167.73099999997,
+        "Profit": 26602.2251,
+        "Lines": 616,
+        "Margin %": 8.1,
+        "Share of sales %": 14.3
+      },
+      "Storage": {
+        "Sales": 223843.608,
+        "Profit": 21278.8264,
+        "Lines": 846,
+        "Margin %": 9.5,
+        "Share of sales %": 9.7
+      },
+      "Tables": {
+        "Sales": 206965.532,
+        "Profit": -17725.4811,
+        "Lines": 319,
+        "Margin %": -8.6,
+        "Share of sales %": 9.0
+      },
+      "Binders": {
+        "Sales": 203412.733,
+        "Profit": 30221.7633,
+        "Lines": 1523,
+        "Margin %": 14.9,
+        "Share of sales %": 8.9
+      },
+      "Machines": {
+        "Sales": 189238.631,
+        "Profit": 3384.7569,
+        "Lines": 115,
+        "Margin %": 1.8,
+        "Share of sales %": 8.2
+      },
+      "Accessories": {
+        "Sales": 167380.318,
+        "Profit": 41936.6357,
+        "Lines": 775,
+        "Margin %": 25.1,
+        "Share of sales %": 7.3
+      },
+      "Copiers": {
+        "Sales": 149528.03,
+        "Profit": 55617.8249,
+        "Lines": 68,
+        "Margin %": 37.2,
+        "Share of sales %": 6.5
+      },
+      "Bookcases": {
+        "Sales": 114879.9963,
+        "Profit": -3472.556,
+        "Lines": 228,
+        "Margin %": -3.0,
+        "Share of sales %": 5.0
+      },
+      "Appliances": {
+        "Sales": 107532.16100000001,
+        "Profit": 18138.005400000002,
+        "Lines": 466,
+        "Margin %": 16.9,
+        "Share of sales %": 4.7
+      },
+      "Furnishings": {
+        "Sales": 91705.164,
+        "Profit": 13059.1436,
+        "Lines": 957,
+        "Margin %": 14.2,
+        "Share of sales %": 4.0
+      },
+      "Paper": {
+        "Sales": 78479.206,
+        "Profit": 34053.5693,
+        "Lines": 1370,
+        "Margin %": 43.4,
+        "Share of sales %": 3.4
+      },
+      "Supplies": {
+        "Sales": 46673.538,
+        "Profit": -1189.0995,
+        "Lines": 190,
+        "Margin %": -2.5,
+        "Share of sales %": 2.0
+      },
+      "Art": {
+        "Sales": 27118.792,
+        "Profit": 6527.787,
+        "Lines": 796,
+        "Margin %": 24.1,
+        "Share of sales %": 1.2
+      },
+      "Envelopes": {
+        "Sales": 16476.402,
+        "Profit": 6964.1767,
+        "Lines": 254,
+        "Margin %": 42.3,
+        "Share of sales %": 0.7
+      },
+      "Labels": {
+        "Sales": 12486.312,
+        "Profit": 5546.254,
+        "Lines": 364,
+        "Margin %": 44.4,
+        "Share of sales %": 0.5
+      },
+      "Fasteners": {
+        "Sales": 3024.28,
+        "Profit": 949.5182,
+        "Lines": 217,
+        "Margin %": 31.4,
+        "Share of sales %": 0.1
+      }
     },
-    "Storage": {
-      "Sales": 223843.61,
-      "Profit": 21278.83,
-      "Lines": 846,
-      "Margin %": 9.5
+    "by_region": {
+      "West": {
+        "Sales": 725457.8245,
+        "Profit": 108418.4489,
+        "Lines": 3203,
+        "Margin %": 14.9,
+        "Share of sales %": 31.6
+      },
+      "East": {
+        "Sales": 678499.868,
+        "Profit": 91534.8388,
+        "Lines": 2847,
+        "Margin %": 13.5,
+        "Share of sales %": 29.5
+      },
+      "Central": {
+        "Sales": 501239.8908,
+        "Profit": 39706.3625,
+        "Lines": 2323,
+        "Margin %": 7.9,
+        "Share of sales %": 21.8
+      },
+      "South": {
+        "Sales": 391721.905,
+        "Profit": 46749.4303,
+        "Lines": 1620,
+        "Margin %": 11.9,
+        "Share of sales %": 17.1
+      }
     },
-    "Tables": {
-      "Sales": 206965.53,
-      "Profit": -17725.48,
-      "Lines": 319,
-      "Margin %": -8.6
+    "by_seg": {
+      "Consumer": {
+        "Sales": 1161401.345,
+        "Profit": 134119.2092,
+        "Lines": 5191,
+        "Margin %": 11.5,
+        "Share of sales %": 50.6
+      },
+      "Corporate": {
+        "Sales": 706146.3668,
+        "Profit": 91979.134,
+        "Lines": 3020,
+        "Margin %": 13.0,
+        "Share of sales %": 30.7
+      },
+      "Home Office": {
+        "Sales": 429371.7765,
+        "Profit": 60310.7373,
+        "Lines": 1782,
+        "Margin %": 14.0,
+        "Share of sales %": 18.7
+      }
     },
-    "Binders": {
-      "Sales": 203412.73,
-      "Profit": 30221.76,
-      "Lines": 1523,
-      "Margin %": 14.9
+    "by_ship": {
+      "Standard Class": {
+        "Sales": 1357934.371,
+        "Profit": 164100.8463,
+        "Lines": 5967,
+        "Margin %": 12.1,
+        "Share of sales %": 59.1
+      },
+      "Second Class": {
+        "Sales": 459193.5694,
+        "Profit": 57446.6354,
+        "Lines": 1945,
+        "Margin %": 12.5,
+        "Share of sales %": 20.0
+      },
+      "First Class": {
+        "Sales": 351428.4229,
+        "Profit": 48969.8399,
+        "Lines": 1538,
+        "Margin %": 13.9,
+        "Share of sales %": 15.3
+      },
+      "Same Day": {
+        "Sales": 128363.125,
+        "Profit": 15891.7589,
+        "Lines": 543,
+        "Margin %": 12.4,
+        "Share of sales %": 5.6
+      }
     },
-    "Machines": {
-      "Sales": 189238.63,
-      "Profit": 3384.76,
-      "Lines": 115,
-      "Margin %": 1.8
+    "by_year": {
+      "2017": {
+        "Sales": 733215.2552,
+        "Profit": 93439.2696,
+        "Lines": 3312,
+        "Margin %": 12.7,
+        "Share of sales %": 31.9
+      },
+      "2016": {
+        "Sales": 609205.598,
+        "Profit": 81795.1743,
+        "Lines": 2587,
+        "Margin %": 13.4,
+        "Share of sales %": 26.5
+      },
+      "2014": {
+        "Sales": 483966.1261,
+        "Profit": 49556.0329,
+        "Lines": 1992,
+        "Margin %": 10.2,
+        "Share of sales %": 21.1
+      },
+      "2015": {
+        "Sales": 470532.509,
+        "Profit": 61618.6037,
+        "Lines": 2102,
+        "Margin %": 13.1,
+        "Share of sales %": 20.5
+      }
     },
-    "Accessories": {
-      "Sales": 167380.32,
-      "Profit": 41936.64,
-      "Lines": 775,
-      "Margin %": 25.1
+    "by_state": {
+      "California": {
+        "Sales": 457687.6315,
+        "Profit": 76381.38709999999,
+        "Lines": 2001,
+        "Margin %": 16.7,
+        "Share of sales %": 19.9
+      },
+      "New York": {
+        "Sales": 310876.271,
+        "Profit": 74038.5486,
+        "Lines": 1128,
+        "Margin %": 23.8,
+        "Share of sales %": 13.5
+      },
+      "Texas": {
+        "Sales": 170188.0458,
+        "Profit": -25729.3563,
+        "Lines": 985,
+        "Margin %": -15.1,
+        "Share of sales %": 7.4
+      },
+      "Washington": {
+        "Sales": 138641.27,
+        "Profit": 33402.6517,
+        "Lines": 506,
+        "Margin %": 24.1,
+        "Share of sales %": 6.0
+      },
+      "Pennsylvania": {
+        "Sales": 116511.914,
+        "Profit": -15559.9603,
+        "Lines": 587,
+        "Margin %": -13.4,
+        "Share of sales %": 5.1
+      },
+      "Florida": {
+        "Sales": 89473.708,
+        "Profit": -3399.3017000000004,
+        "Lines": 383,
+        "Margin %": -3.8,
+        "Share of sales %": 3.9
+      },
+      "Illinois": {
+        "Sales": 80166.101,
+        "Profit": -12607.887,
+        "Lines": 492,
+        "Margin %": -15.7,
+        "Share of sales %": 3.5
+      },
+      "Ohio": {
+        "Sales": 77976.764,
+        "Profit": -16959.3178,
+        "Lines": 468,
+        "Margin %": -21.7,
+        "Share of sales %": 3.4
+      },
+      "Michigan": {
+        "Sales": 76269.614,
+        "Profit": 24463.1876,
+        "Lines": 255,
+        "Margin %": 32.1,
+        "Share of sales %": 3.3
+      },
+      "Virginia": {
+        "Sales": 70636.72,
+        "Profit": 18597.9504,
+        "Lines": 224,
+        "Margin %": 26.3,
+        "Share of sales %": 3.1
+      },
+      "North Carolina": {
+        "Sales": 55603.164,
+        "Profit": -7490.9122,
+        "Lines": 249,
+        "Margin %": -13.5,
+        "Share of sales %": 2.4
+      },
+      "Indiana": {
+        "Sales": 53555.36,
+        "Profit": 18382.9363,
+        "Lines": 149,
+        "Margin %": 34.3,
+        "Share of sales %": 2.3
+      },
+      "Georgia": {
+        "Sales": 49095.84,
+        "Profit": 16250.0433,
+        "Lines": 184,
+        "Margin %": 33.1,
+        "Share of sales %": 2.1
+      },
+      "Kentucky": {
+        "Sales": 36591.75,
+        "Profit": 11199.6966,
+        "Lines": 139,
+        "Margin %": 30.6,
+        "Share of sales %": 1.6
+      },
+      "New Jersey": {
+        "Sales": 35764.312,
+        "Profit": 9772.9138,
+        "Lines": 130,
+        "Margin %": 27.3,
+        "Share of sales %": 1.6
+      },
+      "Arizona": {
+        "Sales": 35282.001,
+        "Profit": -3427.9246,
+        "Lines": 224,
+        "Margin %": -9.7,
+        "Share of sales %": 1.5
+      },
+      "Wisconsin": {
+        "Sales": 32114.61,
+        "Profit": 8401.8004,
+        "Lines": 110,
+        "Margin %": 26.2,
+        "Share of sales %": 1.4
+      },
+      "Colorado": {
+        "Sales": 32108.118,
+        "Profit": -6527.8579,
+        "Lines": 182,
+        "Margin %": -20.3,
+        "Share of sales %": 1.4
+      },
+      "Tennessee": {
+        "Sales": 30661.873,
+        "Profit": -5341.6936,
+        "Lines": 183,
+        "Margin %": -17.4,
+        "Share of sales %": 1.3
+      },
+      "Minnesota": {
+        "Sales": 29863.15,
+        "Profit": 10823.1874,
+        "Lines": 89,
+        "Margin %": 36.2,
+        "Share of sales %": 1.3
+      },
+      "Massachusetts": {
+        "Sales": 28634.434,
+        "Profit": 6785.5016000000005,
+        "Lines": 135,
+        "Margin %": 23.7,
+        "Share of sales %": 1.2
+      },
+      "Delaware": {
+        "Sales": 27451.069,
+        "Profit": 9977.3748,
+        "Lines": 96,
+        "Margin %": 36.3,
+        "Share of sales %": 1.2
+      },
+      "Maryland": {
+        "Sales": 23705.523,
+        "Profit": 7031.1788,
+        "Lines": 105,
+        "Margin %": 29.7,
+        "Share of sales %": 1.0
+      },
+      "Rhode Island": {
+        "Sales": 22627.956,
+        "Profit": 7285.6293000000005,
+        "Lines": 56,
+        "Margin %": 32.2,
+        "Share of sales %": 1.0
+      },
+      "Missouri": {
+        "Sales": 22205.15,
+        "Profit": 6436.2105,
+        "Lines": 66,
+        "Margin %": 29.0,
+        "Share of sales %": 1.0
+      },
+      "Oklahoma": {
+        "Sales": 19683.39,
+        "Profit": 4853.956,
+        "Lines": 66,
+        "Margin %": 24.7,
+        "Share of sales %": 0.9
+      },
+      "Alabama": {
+        "Sales": 19510.64,
+        "Profit": 5786.8253,
+        "Lines": 61,
+        "Margin %": 29.7,
+        "Share of sales %": 0.8
+      },
+      "Oregon": {
+        "Sales": 17431.15,
+        "Profit": -1190.4705,
+        "Lines": 124,
+        "Margin %": -6.8,
+        "Share of sales %": 0.8
+      },
+      "Nevada": {
+        "Sales": 16729.102,
+        "Profit": 3316.7659,
+        "Lines": 39,
+        "Margin %": 19.8,
+        "Share of sales %": 0.7
+      },
+      "Connecticut": {
+        "Sales": 13384.357,
+        "Profit": 3511.4918,
+        "Lines": 82,
+        "Margin %": 26.2,
+        "Share of sales %": 0.6
+      },
+      "Arkansas": {
+        "Sales": 11678.13,
+        "Profit": 4008.6871,
+        "Lines": 60,
+        "Margin %": 34.3,
+        "Share of sales %": 0.5
+      },
+      "Utah": {
+        "Sales": 11220.056,
+        "Profit": 2546.5335,
+        "Lines": 53,
+        "Margin %": 22.7,
+        "Share of sales %": 0.5
+      },
+      "Mississippi": {
+        "Sales": 10771.34,
+        "Profit": 3172.9762,
+        "Lines": 53,
+        "Margin %": 29.5,
+        "Share of sales %": 0.5
+      },
+      "Louisiana": {
+        "Sales": 9217.03,
+        "Profit": 2196.1023,
+        "Lines": 42,
+        "Margin %": 23.8,
+        "Share of sales %": 0.4
+      },
+      "Vermont": {
+        "Sales": 8929.369999999999,
+        "Profit": 2244.9782999999998,
+        "Lines": 11,
+        "Margin %": 25.1,
+        "Share of sales %": 0.4
+      },
+      "South Carolina": {
+        "Sales": 8481.71,
+        "Profit": 1769.0566,
+        "Lines": 42,
+        "Margin %": 20.9,
+        "Share of sales %": 0.4
+      },
+      "Nebraska": {
+        "Sales": 7464.93,
+        "Profit": 2037.0942000000002,
+        "Lines": 38,
+        "Margin %": 27.3,
+        "Share of sales %": 0.3
+      },
+      "New Hampshire": {
+        "Sales": 7292.524,
+        "Profit": 1706.5028,
+        "Lines": 27,
+        "Margin %": 23.4,
+        "Share of sales %": 0.3
+      },
+      "Montana": {
+        "Sales": 5589.352,
+        "Profit": 1833.3285,
+        "Lines": 15,
+        "Margin %": 32.8,
+        "Share of sales %": 0.2
+      },
+      "New Mexico": {
+        "Sales": 4783.522,
+        "Profit": 1157.1161,
+        "Lines": 37,
+        "Margin %": 24.2,
+        "Share of sales %": 0.2
+      },
+      "Iowa": {
+        "Sales": 4579.76,
+        "Profit": 1183.8119,
+        "Lines": 30,
+        "Margin %": 25.8,
+        "Share of sales %": 0.2
+      },
+      "Idaho": {
+        "Sales": 4382.486,
+        "Profit": 826.7231,
+        "Lines": 21,
+        "Margin %": 18.9,
+        "Share of sales %": 0.2
+      },
+      "Kansas": {
+        "Sales": 2914.31,
+        "Profit": 836.4435,
+        "Lines": 24,
+        "Margin %": 28.7,
+        "Share of sales %": 0.1
+      },
+      "District of Columbia": {
+        "Sales": 2865.02,
+        "Profit": 1059.5892999999999,
+        "Lines": 10,
+        "Margin %": 37.0,
+        "Share of sales %": 0.1
+      },
+      "Wyoming": {
+        "Sales": 1603.136,
+        "Profit": 100.196,
+        "Lines": 1,
+        "Margin %": 6.2,
+        "Share of sales %": 0.1
+      },
+      "South Dakota": {
+        "Sales": 1315.56,
+        "Profit": 394.8283,
+        "Lines": 12,
+        "Margin %": 30.0,
+        "Share of sales %": 0.1
+      },
+      "Maine": {
+        "Sales": 1270.53,
+        "Profit": 454.4862,
+        "Lines": 8,
+        "Margin %": 35.8,
+        "Share of sales %": 0.1
+      },
+      "West Virginia": {
+        "Sales": 1209.824,
+        "Profit": 185.9216,
+        "Lines": 4,
+        "Margin %": 15.4,
+        "Share of sales %": 0.1
+      },
+      "North Dakota": {
+        "Sales": 919.91,
+        "Profit": 230.1497,
+        "Lines": 7,
+        "Margin %": 25.0,
+        "Share of sales %": 0.0
+      }
     },
-    "Copiers": {
-      "Sales": 149528.03,
-      "Profit": 55617.82,
-      "Lines": 68,
-      "Margin %": 37.2
+    "by_calendar_month": {
+      "11": {
+        "Sales": 352461.071,
+        "Profit": 35468.4265,
+        "Lines": 1471,
+        "Margin %": 10.1,
+        "Share of sales %": 15.3
+      },
+      "12": {
+        "Sales": 325293.5035,
+        "Profit": 43369.1919,
+        "Lines": 1408,
+        "Margin %": 13.3,
+        "Share of sales %": 14.2
+      },
+      "9": {
+        "Sales": 307649.9457,
+        "Profit": 36857.4753,
+        "Lines": 1383,
+        "Margin %": 12.0,
+        "Share of sales %": 13.4
+      },
+      "3": {
+        "Sales": 205005.4888,
+        "Profit": 28594.6872,
+        "Lines": 696,
+        "Margin %": 13.9,
+        "Share of sales %": 8.9
+      },
+      "10": {
+        "Sales": 200322.9847,
+        "Profit": 31784.0413,
+        "Lines": 819,
+        "Margin %": 15.9,
+        "Share of sales %": 8.7
+      },
+      "8": {
+        "Sales": 159044.063,
+        "Profit": 21776.9384,
+        "Lines": 706,
+        "Margin %": 13.7,
+        "Share of sales %": 6.9
+      },
+      "5": {
+        "Sales": 155028.8117,
+        "Profit": 22411.3078,
+        "Lines": 735,
+        "Margin %": 14.5,
+        "Share of sales %": 6.7
+      },
+      "6": {
+        "Sales": 152718.6793,
+        "Profit": 21285.7954,
+        "Lines": 717,
+        "Margin %": 13.9,
+        "Share of sales %": 6.6
+      },
+      "7": {
+        "Sales": 147238.097,
+        "Profit": 13832.6648,
+        "Lines": 710,
+        "Margin %": 9.4,
+        "Share of sales %": 6.4
+      },
+      "4": {
+        "Sales": 137480.7566,
+        "Profit": 11599.4951,
+        "Lines": 667,
+        "Margin %": 8.4,
+        "Share of sales %": 6.0
+      },
+      "1": {
+        "Sales": 94924.8356,
+        "Profit": 9134.4461,
+        "Lines": 381,
+        "Margin %": 9.6,
+        "Share of sales %": 4.1
+      },
+      "2": {
+        "Sales": 59751.2514,
+        "Profit": 10294.6107,
+        "Lines": 300,
+        "Margin %": 17.2,
+        "Share of sales %": 2.6
+      }
     },
-    "Bookcases": {
-      "Sales": 114880.0,
-      "Profit": -3472.56,
-      "Lines": 228,
-      "Margin %": -3.0
+    "by_band": {
+      "0%": {
+        "Sales": 1087908.47,
+        "Profit": 320987.6032,
+        "Lines": 4798,
+        "Margin %": 29.5,
+        "Share of sales %": 47.4
+      },
+      "11-20%": {
+        "Sales": 792152.8895,
+        "Profit": 91756.2975,
+        "Lines": 3709,
+        "Margin %": 11.6,
+        "Share of sales %": 34.5
+      },
+      "31-40%": {
+        "Sales": 130911.2428,
+        "Profit": -25448.1881,
+        "Lines": 233,
+        "Margin %": -19.4,
+        "Share of sales %": 5.7
+      },
+      "41-80%": {
+        "Sales": 128632.25200000001,
+        "Profit": -99558.5905,
+        "Lines": 933,
+        "Margin %": -77.4,
+        "Share of sales %": 5.6
+      },
+      "21-30%": {
+        "Sales": 102945.283,
+        "Profit": -10357.2186,
+        "Lines": 226,
+        "Margin %": -10.1,
+        "Share of sales %": 4.5
+      },
+      "1-10%": {
+        "Sales": 54369.351,
+        "Profit": 9029.177,
+        "Lines": 94,
+        "Margin %": 16.6,
+        "Share of sales %": 2.4
+      }
     },
-    "Appliances": {
-      "Sales": 107532.16,
-      "Profit": 18138.01,
-      "Lines": 466,
-      "Margin %": 16.9
-    },
-    "Furnishings": {
-      "Sales": 91705.16,
-      "Profit": 13059.14,
-      "Lines": 957,
-      "Margin %": 14.2
-    },
-    "Paper": {
-      "Sales": 78479.21,
-      "Profit": 34053.57,
-      "Lines": 1370,
-      "Margin %": 43.4
-    },
-    "Supplies": {
-      "Sales": 46673.54,
-      "Profit": -1189.1,
-      "Lines": 190,
-      "Margin %": -2.5
-    },
-    "Art": {
-      "Sales": 27118.79,
-      "Profit": 6527.79,
-      "Lines": 796,
-      "Margin %": 24.1
-    },
-    "Envelopes": {
-      "Sales": 16476.4,
-      "Profit": 6964.18,
-      "Lines": 254,
-      "Margin %": 42.3
-    },
-    "Labels": {
-      "Sales": 12486.31,
-      "Profit": 5546.25,
-      "Lines": 364,
-      "Margin %": 44.4
-    },
-    "Fasteners": {
-      "Sales": 3024.28,
-      "Profit": 949.52,
-      "Lines": 217,
-      "Margin %": 31.4
-    }
-  },
-  "by_region": {
-    "West": {
-      "Sales": 725457.82,
-      "Profit": 108418.45,
-      "Lines": 3203,
-      "Margin %": 14.9
-    },
-    "East": {
-      "Sales": 678499.87,
-      "Profit": 91534.84,
-      "Lines": 2847,
-      "Margin %": 13.5
-    },
-    "Central": {
-      "Sales": 501239.89,
-      "Profit": 39706.36,
-      "Lines": 2323,
-      "Margin %": 7.9
-    },
-    "South": {
-      "Sales": 391721.9,
-      "Profit": 46749.43,
-      "Lines": 1620,
-      "Margin %": 11.9
-    }
-  },
-  "by_segment": {
-    "Consumer": {
-      "Sales": 1161401.34,
-      "Profit": 134119.21,
-      "Lines": 5191,
-      "Margin %": 11.5
-    },
-    "Corporate": {
-      "Sales": 706146.37,
-      "Profit": 91979.13,
-      "Lines": 3020,
-      "Margin %": 13.0
-    },
-    "Home Office": {
-      "Sales": 429371.78,
-      "Profit": 60310.74,
-      "Lines": 1782,
-      "Margin %": 14.0
-    }
-  },
-  "by_discount_band": {
-    "0%": {
-      "Sales": 1087908.47,
-      "Profit": 320987.6,
-      "Lines": 4798,
-      "Margin %": 29.5
-    },
-    "1-10%": {
-      "Sales": 54369.35,
-      "Profit": 9029.18,
-      "Lines": 94,
-      "Margin %": 16.6
-    },
-    "11-20%": {
-      "Sales": 792152.89,
-      "Profit": 91756.3,
-      "Lines": 3709,
-      "Margin %": 11.6
-    },
-    "21-30%": {
-      "Sales": 102945.28,
-      "Profit": -10357.22,
-      "Lines": 226,
-      "Margin %": -10.1
-    },
-    "31-40%": {
-      "Sales": 130911.24,
-      "Profit": -25448.19,
-      "Lines": 233,
-      "Margin %": -19.4
-    },
-    "41-80%": {
-      "Sales": 128632.25,
-      "Profit": -99558.59,
-      "Lines": 933,
-      "Margin %": -77.4
-    }
-  },
-  "by_year": {
-    "2014": {
-      "Sales": 483966.13,
-      "Profit": 49556.03,
-      "Lines": 1992,
-      "Margin %": 10.2
-    },
-    "2015": {
-      "Sales": 470532.51,
-      "Profit": 61618.6,
-      "Lines": 2102,
-      "Margin %": 13.1
-    },
-    "2016": {
-      "Sales": 609205.6,
-      "Profit": 81795.17,
-      "Lines": 2587,
-      "Margin %": 13.4
-    },
-    "2017": {
-      "Sales": 733215.26,
-      "Profit": 93439.27,
-      "Lines": 3312,
-      "Margin %": 12.7
-    }
-  },
-  "by_ship_mode": {
-    "Standard Class": {
-      "Sales": 1357934.37,
-      "Lines": 5967,
-      "Share of Sales %": 59.1
-    },
-    "Second Class": {
-      "Sales": 459193.57,
-      "Lines": 1945,
-      "Share of Sales %": 20.0
-    },
-    "First Class": {
-      "Sales": 351428.42,
-      "Lines": 1538,
-      "Share of Sales %": 15.3
-    },
-    "Same Day": {
-      "Sales": 128363.12,
-      "Lines": 543,
-      "Share of Sales %": 5.6
-    }
-  },
-  "top_states": {
-    "California": {
-      "Sales": 457687.63,
-      "Profit": 76381.39
-    },
-    "New York": {
-      "Sales": 310876.27,
-      "Profit": 74038.55
-    },
-    "Texas": {
-      "Sales": 170188.05,
-      "Profit": -25729.36
-    },
-    "Washington": {
-      "Sales": 138641.27,
-      "Profit": 33402.65
-    },
-    "Pennsylvania": {
-      "Sales": 116511.91,
-      "Profit": -15559.96
+    "mean_discount_by_sub": {
+      "Accessories": 7.8,
+      "Appliances": 16.7,
+      "Art": 7.5,
+      "Binders": 37.2,
+      "Bookcases": 21.1,
+      "Chairs": 17.0,
+      "Copiers": 16.2,
+      "Envelopes": 8.0,
+      "Fasteners": 8.2,
+      "Furnishings": 13.8,
+      "Labels": 6.9,
+      "Machines": 30.6,
+      "Paper": 7.5,
+      "Phones": 15.5,
+      "Storage": 7.5,
+      "Supplies": 7.7,
+      "Tables": 26.1
     }
   },
   "correlation": {
@@ -359,5 +828,42 @@
       "Profit": 1.0
     }
   },
-  "issues": []
+  "self_check": {
+    "passed": true,
+    "checks": [
+      {
+        "value": "rows after cleaning",
+        "in_report": 9993.0,
+        "recomputed": 9993.0,
+        "ok": true
+      },
+      {
+        "value": "total sales",
+        "in_report": 2296919.4883000003,
+        "recomputed": 2296919.4883,
+        "ok": true
+      },
+      {
+        "value": "Technology sales",
+        "in_report": 836154.033,
+        "recomputed": 836154.033,
+        "ok": true
+      },
+      {
+        "value": "share of lines with a discount %",
+        "in_report": 51.98639047333133,
+        "recomputed": 51.98639047333133,
+        "ok": true
+      },
+      {
+        "value": "highest month of sales",
+        "in_report": 118447.825,
+        "recomputed": 118447.82500000003,
+        "ok": true
+      }
+    ]
+  },
+  "issues": [
+    "Postal Code lost a leading zero in 449 rows before the file was written (for example 1040 rather than 01040). The value cannot be recovered, so the column is kept as text and used in no calculation."
+  ]
 }
