@@ -49,7 +49,8 @@ Column roles are in `column_roles.md`: 2 date columns, 4 numeric measures, 8 cat
 1. Read the file as cp1252: UTF-8 fails on byte 0xF6 (a Windows-1252 character), so cp1252 was used. Cleaned every text column by removing non-breaking spaces and leading/trailing spaces (225 cells), so one product is not split into two spellings.
 2. Converted Order Date and Ship Date from text (MM/DD/YYYY) to dates; 0 values failed to parse.
 3. Checked Sales, Quantity, Discount and Profit: all values are numeric, so no text-to-number repair was needed.
-4. Kept Postal Code as text because it is a label, not a quantity. It arrives as a whole number, and 449 values have fewer than five digits, so a leading zero was lost before this file was written and cannot be restored.
+4. 438 values had only four digits, so a leading zero was lost. All 438 are in MA, NJ, CT, RI, NH and ME,
+where zip codes start with 0. 11 Vermont rows kept their zero (05408) and are not affected.
 5. Removed 1 exact duplicate record(s): rows identical in all 20 business columns and differing only in Row ID (a per-row counter).
 6. No missing values in any of the 21 columns, so the 40% rule did not apply and nothing was imputed.
 7. Added helper columns (not in the source file): Order Year, Order Month, Calendar Month, Profit Margin % = Profit / Sales, Ship Days = Ship Date - Order Date, and Discount Band.
@@ -282,7 +283,8 @@ of all sales), and the ten states shown together carry
 
 ## 7. Issues
 
-- Postal Code lost a leading zero in 449 rows before the file was written (for example 1040 rather than 01040). The value cannot be recovered, so the column is kept as text and used in no calculation.
+- 438 values had only four digits, so a leading zero was lost. All 438 are in MA, NJ, CT, RI, NH and ME,
+where zip codes start with 0. 11 Vermont rows kept their zero (05408) and are not affected.
 - The file states no currency or unit for Sales, Discount or Profit, so the report names none.
 - `Country` has a single value, so no chart or table splits by country.
 
