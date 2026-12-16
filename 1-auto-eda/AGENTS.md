@@ -9,7 +9,7 @@
 - Only use the data in the file. Do not make up numbers.
 - If something fails, explain the error in outputs/report.md under "Issues" and continue with the rest.
 
-- - Start report.md with a 5-line summary: the top findings and the main numbers.
+- Start report.md with a 5-line summary: the top findings and the main numbers.
 - Embed every chart in the report with Markdown image links, like ![Chart title](charts/01_name.png).
 - Use the real script file name in the report.
 - If rows are removed, show the raw totals next to the cleaned totals, and list the removed Row IDs as an assumption.
